@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/into-parts",
+  "crates/into-parts-derive",
+]
+
+[workspace.lints.clippy]
+all = "deny"
