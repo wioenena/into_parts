@@ -1,6 +1,6 @@
 [package]
 name = "into-parts-derive"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 description = "Derive macro for the IntoParts trait."
 readme = "README.md"
