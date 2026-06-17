@@ -1,7 +1,6 @@
 #[cfg(test)]
 mod tests {
     use into_parts::IntoParts;
-    use into_parts_derive::IntoParts;
 
     #[derive(Debug, IntoParts)]
     struct User {

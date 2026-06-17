@@ -7,3 +7,7 @@ mod into_parts;
 
 /// Re-export of the `IntoParts` trait.
 pub use into_parts::IntoParts;
+
+/// Re-export of the `IntoParts` derive macro.
+#[cfg(feature = "derive")]
+pub use into_parts_derive::IntoParts;
